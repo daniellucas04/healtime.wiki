@@ -1,5 +1,5 @@
 Este é um aplicativo para gerenciamento de medicamentos desenvolvido para a disciplina de Projetos e Desenvolvimento de Sistemas II
-> Tecnologia em Análise e Desenvolvimento de Sistemas, IFSP - Campûs Barretos
+> Tecnologia em Análise e Desenvolvimento de Sistemas, IFSP - Campus Barretos
 
 # Documentação
 

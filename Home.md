@@ -3,5 +3,6 @@ Este é um aplicativo para gerenciamento de medicamentos desenvolvido para a dis
 
 # Documentação
 
-[Arquitetura](Arquitetura), para informações sobre a arquitetura utilizada do aplicativo.
-[Arquitetura](Arquitetura), para informações sobre a arquitetura utilizada do aplicativo.
+Informações sobre a arquitetura utilizada do aplicativo: [Arquitetura](Arquitetura); <br>
+Informações sobre as tecnologias e as licenças dos softwares utilizados: [Tecnologias](Tecnologias); <br>
+Informações sobre os requisitos e demais informações sobre a documentação do sistema: [Documentação](Documentação); <br>

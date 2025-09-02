@@ -2,8 +2,8 @@ Acesse as seções abaixo:
 
 [Casos de Uso](Casos-de-Uso)
 
-[Diagrama de Classes]()
+[Diagrama de Classes](Diagrama-de-Classes)
 
 [Requisitos](Requisitos)
 
-[Dicionário de Dados]()
+[Dicionário de Dados](Dicionário-de-Dados)

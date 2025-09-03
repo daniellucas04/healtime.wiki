@@ -4,12 +4,12 @@
 
 O sistema possui apenas um ator, o próprio usuário.
 
-### Casos de Uso
+## Casos de Uso
 
-## 1. Cadastrar medicamento
+### 1. Cadastrar medicamento
 
 O usuário realiza o cadastro de um medicamento
 
-## 2. Listar medicamentos
+### 2. Listar medicamentos
 
 O usuário visualiza os medicamentos cadastrados

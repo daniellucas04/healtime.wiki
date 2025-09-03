@@ -1,6 +1,6 @@
 Acesse as seções abaixo:
 
-[Casos de Uso](Casos-de-Uso)
+[Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 
 [Diagrama de Classes](Diagrama-de-Classes)
 

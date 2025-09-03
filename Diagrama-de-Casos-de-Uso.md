@@ -1,4 +1,4 @@
-### Diagrama
+## Diagrama
 
 <img width="845" height="630" alt="Healtime" src="https://github.com/user-attachments/assets/4893dfda-c0f6-4305-af6b-07402ab79b89" />
 

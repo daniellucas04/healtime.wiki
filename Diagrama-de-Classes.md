@@ -1,4 +1,6 @@
-## Imagem do Diagrama de Classes
+## Diagrama
+
+<img width="1437" height="734" alt="diagrama-classe-medicamento" src="https://github.com/user-attachments/assets/750e44cc-5f9a-435d-b128-da90e912287d" />
 
 ## Classes
 

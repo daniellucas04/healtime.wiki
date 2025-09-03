@@ -2,6 +2,10 @@
 
 A base de dados do sistema deve possuir o nome `healtime`. Ela deve ser executada nativamente utilizando o SQLite instalado no aparelho.
 
+## Diagrama
+
+<img width="316" height="356" alt="Diagrama Relacional" src="https://github.com/user-attachments/assets/ffd5601f-f189-4b59-ab43-86d0b94b4b90" />
+
 ## Tabelas
 
 Abaixo estão descritas as tabelas modeladas no banco.

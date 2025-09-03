@@ -1,5 +1,3 @@
-## RF001 - Cadastrar Medicamento
-
 | Campos                 |                                                                           |
 |------------------------|---------------------------------------------------------------------------|
 | **Descrição**          | Este requisito é iniciado quando o usuário toca no botão para adicionar um novo medicamento. O usuário deve informar na tela de cadastro passo a passo o nome e tipo do medicamento, o tipo de frequência, o valor da frequência, a duração, a quantidade total de medicamento e a data e hora da primeira vez que o medicamento será ministrado  |

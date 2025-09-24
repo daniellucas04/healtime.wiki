@@ -22,10 +22,10 @@ O aplicativo deve funcionar nos dispositivos Android (mínimo Android SDK 24) e 
 
 O código fonte do aplicativo deve seguir o padrão arquitetural `MVC` + `DAO`, conforme descrito abaixo:
 
-Model (Modelo): Responsável por representar os dados e as regras de negócio da aplicação. Deve conter apenas a lógica essencial relacionada aos dados e estruturas de entidades e estados.
+`Model (Modelo)`: Responsável por representar os dados e as regras de negócio da aplicação. Deve conter apenas a lógica essencial relacionada aos dados e estruturas de entidades e estados.
 
-View (Visão): Responsável pela apresentação da interface do usuário. Deve conter apenas elementos de exibição e interação, evitando qualquer lógica de negócio ou acesso direto a dados.
+`View (Visão)`: Responsável pela apresentação da interface do usuário. Deve conter apenas elementos de exibição e interação, evitando qualquer lógica de negócio ou acesso direto a dados.
 
-Controller (Controlador): Atua como intermediário entre a View e o Model, processando as entradas do usuário, acionando a lógica de negócio no DAO e atualizando a View conforme necessário. Deve conter a lógica de controle da aplicação.
+`Controller (Controlador)`: Atua como intermediário entre a View e o Model, processando as entradas do usuário, acionando a lógica de negócio no DAO e atualizando a View conforme necessário. Deve conter a lógica de controle da aplicação.
 
-DAO (Data Access Object): Responsável por encapsular todas as operações de acesso e persistência de dados (como consultas ao banco de dados). O uso do DAO promove a separação entre a lógica de negócio (Model) e os detalhes de acesso a dados, facilitando manutenções e alterações futuras no mecanismo de persistência.
+`DAO (Data Access Object)`: Responsável por encapsular todas as operações de acesso e persistência de dados (como consultas ao banco de dados). O uso do DAO promove a separação entre a lógica de negócio (Model) e os detalhes de acesso a dados, facilitando manutenções e alterações futuras no mecanismo de persistência.

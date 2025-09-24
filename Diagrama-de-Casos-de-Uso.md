@@ -1,6 +1,6 @@
 ## Diagrama
 
-<img width="845" height="845" alt="diagrama_caso_de_uso" src="https://github.com/user-attachments/assets/dbae6523-5299-4742-aa92-7b3aca74c2a6" />
+<img width="700" height="700" alt="diagrama_caso_de_uso" src="https://github.com/user-attachments/assets/2a0ad2c4-04de-4fba-99d5-9772bf0b0d2a" />
 
 O sistema possui apenas um ator, o próprio usuário.
 

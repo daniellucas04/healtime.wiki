@@ -38,6 +38,6 @@ O usuário realiza a alteração de informações de um medicamento ([RF007 - Ed
 
 O usuário realiza a alteração de informações de um medicamento ([RF008 - Remover pessoa]())
 
-### 9. Alterar status do medicamento
+### 9. Alterar situação do medicamento
 
-O usuário realiza a alteração de informações de um medicamento ([RF009 - Alterar status do medicamento]())
+O usuário realiza a alteração de informações de um medicamento ([RF009 - Alterar situação do medicamento]())

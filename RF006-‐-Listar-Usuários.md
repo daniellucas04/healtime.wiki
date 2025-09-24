@@ -12,7 +12,7 @@
 
 ## Diagrama de sequência
 
-<img width="392" height="285" alt="diagrama-sequencia-listar-medicamentos" src="https://github.com/user-attachments/assets/b8599d17-1e46-462b-b4e5-e6a385d53dab" />
+<img width="219" height="179" alt="diagrama-sequencia-listar-users" src="https://github.com/user-attachments/assets/1ca194c8-96cb-426c-9f42-a97bee994dd6" />
 
 <br>
 

@@ -32,7 +32,7 @@ O usuário visualiza as pessoas cadastradas ([RF006 - Listar usuários](https://
 
 ### 7. Editar usuário
 
-O usuário realiza a alteração de informações de uma pessoa([RF007 - Editar usuário](https://github.com/daniellucas04/healtime/wiki/RF007%E2%80%90-Editar-Usu%C3%A1rio))
+O usuário realiza a alteração de informações de uma pessoa ([RF007 - Editar usuário](https://github.com/daniellucas04/healtime/wiki/RF007%E2%80%90-Editar-Usu%C3%A1rio))
 
 ### 8. Remover usuário
 

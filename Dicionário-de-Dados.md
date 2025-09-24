@@ -4,7 +4,7 @@ A base de dados do sistema deve possuir o nome `healtime`. Ela deve ser executad
 
 ## Diagrama
 
-<img width="316" height="356" alt="Diagrama Relacional" src="https://github.com/user-attachments/assets/ffd5601f-f189-4b59-ab43-86d0b94b4b90" />
+<img width="436" height="314" alt="Diagrama Relacional" src="https://github.com/user-attachments/assets/c5110d81-ffa4-4f64-8e3c-393756bacf01" />
 
 ## Tabelas
 
@@ -17,8 +17,38 @@ Abaixo estão descritas as tabelas modeladas no banco.
 | `id`               | INTEGER      | Sim (PK)    | Identificador único do medicamento. Gerado automaticamente (autoincrement). |
 | `name`             | TEXT         | Sim         | Nome do medicamento.                                                      |
 | `type`             | TEXT         | Sim         | Tipo do medicamento (Comprimido, Injeção, Gotas, Pomada, Inalador, Líquido). |
-| `frequency_type`   | TEXT         | Sim         | Tipo de frequência (Dias, Horas, Semanas, Vezes ao dia) |
+| `frequency_type`   | TEXT         | Sim         | Tipo de frequência (Dias, Horas, Semanas, Vezes ao dia). |
 | `frequency_value`  | NUMERIC      | Sim         | Valor numérico da frequência (8 -> "de 8 em 8 horas").                 |
 | `duration`         | NUMERIC      | Sim         | Duração do tratamento (em dias). |
 | `quantity`         | NUMERIC      | Sim         | Quantidade total do medicamento a ser administrada durante o tratamento. |
 | `first_medication` | TEXT         | Sim         | Data e hora da primeira dose (formato `YYYY-MM-DDTHH:MM:SS`). |
+
+**Descrição da tabela:**  
+A tabela `medications` armazena os dados de cada medicamento cadastrado no sistema, incluindo nome, tipo, frequência de uso, duração do tratamento e quantidade total. Ela serve como base para o agendamento das doses e para o controle do tratamento.
+
+---
+
+### `users`
+
+| Nome da Coluna     | Tipo de Dado | Obrigatório | Descrição                                                                 |
+|--------------------|--------------|-------------|---------------------------------------------------------------------------|
+| `id`               | INTEGER      | Sim (PK)    | Identificador único do usuário. Gerado automaticamente (autoincrement). |
+| `name`             | TEXT         | Sim         | Nome do usuário.                                                      |
+| `birth_date`       | TEXT         | Sim         | Data de nascimento do usuário. |
+
+**Descrição da tabela:**  
+A tabela `users` guarda as informações pessoais dos usuários do sistema, permitindo identificar quem está em tratamento. Ela possibilita associar os medicamentos e seus respectivos agendamentos a cada paciente.
+
+---
+
+### `medication_schedule`
+
+| Nome da Coluna     | Tipo de Dado | Obrigatório | Descrição                                                                 |
+|--------------------|--------------|-------------|---------------------------------------------------------------------------|
+| `id`               | INTEGER      | Sim (PK)    | Identificador único da medicação a ser tomada. Gerado automaticamente (autoincrement). |
+| `date`             | TEXT         | Sim         | Data na qual o medicamento deve ser tomado.                                                      |
+| `status`           | TEXT         | Sim         | Status da medicação sendo eles: "Pendente", "Tomado", "Atrasado", "Esquecido". |
+| `medication_id`    | INTEGER      | Sim         | Identificador da medicação registrada. |
+
+**Descrição da tabela:**  
+A tabela `medication_schedule` registra o cronograma de administração dos medicamentos. Cada linha representa uma dose programada, vinculada a um medicamento específico, com data e status de execução.

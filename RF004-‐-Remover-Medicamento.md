@@ -12,7 +12,7 @@
 
 ## Diagrama de sequência
 
-<img width="685" height="501" alt="diagrama-sequencia-excluir-medicamento" src="https://github.com/user-attachments/assets/ab5b394c-fcdc-42df-a590-33b4d159a8e7" />
+<img width="654" height="499" alt="diagrama-sequencia-excluir-medicamento" src="https://github.com/user-attachments/assets/51be4266-8aed-4c88-9636-ba8eef07539f" />
 
 <br>
 

@@ -1,6 +1,6 @@
 ## Diagrama
 
-<img width="845" height="630" alt="Healtime" src="https://github.com/user-attachments/assets/4893dfda-c0f6-4305-af6b-07402ab79b89" />
+<img width="845" height="845" alt="diagrama_caso_de_uso" src="https://github.com/user-attachments/assets/dbae6523-5299-4742-aa92-7b3aca74c2a6" />
 
 O sistema possui apenas um ator, o próprio usuário.
 
@@ -8,8 +8,36 @@ O sistema possui apenas um ator, o próprio usuário.
 
 ### 1. Cadastrar medicamento
 
-O usuário realiza o cadastro de um medicamento
+O usuário realiza o cadastro de um medicamento ([RF001 - Cadastrar Medicamento](https://github.com/daniellucas04/healtime/wiki/RF001-%E2%80%90-Cadastrar-Medicamento))
 
 ### 2. Listar medicamentos
 
-O usuário visualiza os medicamentos cadastrados
+O usuário visualiza os medicamentos cadastrados ([RF002 - Listar Medicamentos](https://github.com/daniellucas04/healtime/wiki/RF002-%E2%80%90-Listar-medicamentos))
+
+### 3. Editar medicamento
+
+O usuário realiza a alteração de informações de um medicamento ([RF003 - Editar Medicamento]())
+
+### 4. Remover medicamento
+
+O usuário realiza a remoção de um medicamento ([RF004 - Remover Medicamento]())
+
+### 5. Cadastra pessoa
+
+O usuário realiza o cadastro de uma pessoa ([RF005 - Cadastrar pessoa]())
+
+### 6. Listar pessoas
+
+O usuário realiza a alteração de informações de um medicamento ([RF006 - Listar pessoas]())
+
+### 7. Editar pessoa
+
+O usuário realiza a alteração de informações de um medicamento ([RF007 - Editar pessoa]())
+
+### 8. Remover pessoa
+
+O usuário realiza a alteração de informações de um medicamento ([RF008 - Remover pessoa]())
+
+### 9. Alterar status do medicamento
+
+O usuário realiza a alteração de informações de um medicamento ([RF009 - Alterar status do medicamento]())

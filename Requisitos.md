@@ -8,34 +8,45 @@ Realizar o cadastro de um medicamento e informações adicionais informado pelo 
 
 A página inicial deve listar os medicamentos cadastrados pelo usuário. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
-### RF003 - Primeira Utilização
+### RF003 - Editar Medicamento 
 
-O aplicativo deve verificar se é a primeira inicialização no dispositivo em que está instalado.
+O usuário tem opção de editar o medicamento selecionado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
-Em caso positivo (primeira inicialização), o aplicativo deve apresentar uma mensagem amigável de boas vindas.
+### RF004 - Remover medicamento
 
-Em caso positivo, o aplicativo deve exibir de forma rápida as principais funcionalidades.
+O usuário vai ter opção de excluir o medicamento selecionado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
-O aplicativo deve permitir que o usuário possa pular esta etapa (exibição das funcionalidades).
+### RF005 - Cadastrar usuário
 
-Em caso positivo, o aplicativo deve fazer o cadastro de dados iniciais, que é obrigatório.
+O sistema vai permitir criação mais de um usuário. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
-### RF004 - Tema do aplicativo
-O usuário deve ter a opção de escolher o tema do aplicativo.
+### RF006 - Listar usuários
 
-As opções de tema devem incluir: Baseado no sistema operacional , Claro (light) e Escuro (dark).
+O sistema vai permitir listar todos os usuários. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
-### RF005 - Compartilhamento de texto 
-Para cada perfil, o aplicativo deve permitir que o usuário copie um texto com os dados de um ou mais medicamentos agendados.
+### RF007 - Editar usuários 
 
-O aplicativo deve permitir também o compartilhamento deste texto (ex: para aplicativos de troca de mensagens).
+O sistema vai permitir editar o usuário selecionado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
-O texto de compartilhamento deve ser similar ao exemplo: "Olá, Tiago. Você possui agendada a medicação Dipirona (1 comprimido) às 12:00 do dia 19 de novembro de 2024.".
+### RF008 - Remover usuários 
 
-### RF006 - Notificação de medicação
-Ao cadastrar uma nova medicação, o aplicativo deve permitir que o usuário escolha como fazer a notificação das suas doses.
+O sistema vai permitir excluir usuários. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
-As opções de notificação devem incluir (mas não se limitar a): não notificar, notificar no horário, com adiantamento, com atraso, etc..
+### RF009 - Alterar situação do medicamento 
+
+O usuário consegue atualizar a situação do medicamento. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+
+### RF010 - Primeira utilização
+
+O aplicativo deve verificar se é a primeira inicialização no dispositivo em que está instalado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+
+### RF011 - Tema do aplicativo 
+
+O usuário tem a opção de escolher o tema do aplicativo. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+
+### RF012 - Compartilhamento de texto 
+
+Para cada perfil, o aplicativo deve permitir que o usuário envie um texto com os dados dos medicamentos e agendamento. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ## Requisitos Não-Funcionais
 

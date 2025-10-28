@@ -8,6 +8,35 @@ Realizar o cadastro de um medicamento e informações adicionais informado pelo 
 
 A página inicial deve listar os medicamentos cadastrados pelo usuário. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
+### RF003 - Primeira Utilização
+
+O aplicativo deve verificar se é a primeira inicialização no dispositivo em que está instalado.
+
+Em caso positivo (primeira inicialização), o aplicativo deve apresentar uma mensagem amigável de boas vindas.
+
+Em caso positivo, o aplicativo deve exibir de forma rápida as principais funcionalidades.
+
+O aplicativo deve permitir que o usuário possa pular esta etapa (exibição das funcionalidades).
+
+Em caso positivo, o aplicativo deve fazer o cadastro de dados iniciais, que é obrigatório.
+
+### RF004 - Tema do aplicativo
+O usuário deve ter a opção de escolher o tema do aplicativo.
+
+As opções de tema devem incluir: Baseado no sistema operacional , Claro (light) e Escuro (dark).
+
+### RF005 - Compartilhamento de texto 
+Para cada perfil, o aplicativo deve permitir que o usuário copie um texto com os dados de um ou mais medicamentos agendados.
+
+O aplicativo deve permitir também o compartilhamento deste texto (ex: para aplicativos de troca de mensagens).
+
+O texto de compartilhamento deve ser similar ao exemplo: "Olá, Tiago. Você possui agendada a medicação Dipirona (1 comprimido) às 12:00 do dia 19 de novembro de 2024.".
+
+### RF006 - Notificação de medicação
+Ao cadastrar uma nova medicação, o aplicativo deve permitir que o usuário escolha como fazer a notificação das suas doses.
+
+As opções de notificação devem incluir (mas não se limitar a): não notificar, notificar no horário, com adiantamento, com atraso, etc..
+
 ## Requisitos Não-Funcionais
 
 ### RNF001 - Confiabilidade

@@ -12,17 +12,41 @@
 
 ## Diagrama de sequência
 
-<img width="927" height="697" alt="diagrama-sequencia-medicamento-cadastro" src="https://github.com/user-attachments/assets/9ceed099-020e-4209-bb9e-f86ee97b45d2" />
+<img width="525" height="331" alt="compartilhamento" src="https://github.com/user-attachments/assets/afd1554a-ff0e-4654-837a-952137e01b0f" />
 
 <br>
 
-Ao entrar na tela de cadastro o `primeiro passo` deve ser exibido:
-- Após inserção da entrada e tocar no botão próximo, o `segundo passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `terceiro passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `quarto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `quinto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `sexto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `sétimo passo` deve ser exibido.
+Ao acessar a tela inicial, o usuário visualiza a lista de medicamentos cadastrados, cada um representado por um _card_ exibido pelo componente `MedicationsCard`.
 
-Após todas os passos serem preechidos e o tocar no botão finalizar. O controller deverá receber os dados e instânciar um objeto da classe `Medication` para popular os dados e logo após instânciar um objeto do tipo `MedicationDao`. Ao instânciar os objetos deverá utilizar o método `insert`, passando como entrada o objeto da classe `Medication`. No fim da operação, o usuário será redirecionado para a página inicial
+Cada _card_ contém informações sobre o medicamento, incluindo nome, tipo, quantidade, horário e status. No canto direito de cada card há um ícone de compartilhamento (ícone de envio).
 
+O processo ocorre conforme as etapas abaixo:
+
+- A tela inicial (TelaInicial) exibe os medicamentos cadastrados através do componente `MedicationsCard`.
+Este componente recebe os dados de medicamentos (lista de items) e constrói dinamicamente um _card_ para cada registro.
+
+- O usuário pressiona o botão de compartilhamento em um dos cards. Essa ação dispara o método interno `_shareMedication(medication)`.
+
+O método _shareMedication() é executado:
+
+- Obtém as informações do medicamento (nome, data e hora).
+
+- Monta uma mensagem de texto amigável com o formato:
+
+```
+Olá Usuário! Você possui um medicamento agendado.
+
+- PARACETAMOL (28/10/2025) às 14:00
+```
+
+A mensagem é enviada ao serviço SharePlus através do método SharePlus.instance.share(ShareParams), que encapsula o texto e o título “Compartilhar medicamento agendado”.
+
+O SharePlus chama a interface nativa do sistema operacional (Android/iOS), solicitando ao sistema que exiba o menu padrão de compartilhamento.
+
+O sistema exibe as opções disponíveis de compartilhamento, como WhatsApp, Telegram, E-mail, Mensagens, etc.
+
+O usuário escolhe o aplicativo de destino e envia a mensagem.
+O sistema realiza o compartilhamento usando o app escolhido.
+
+Após a operação é encerrando o processo de compartilhamento.
+A tela inicial permanece inalterada, permitindo que o usuário continue navegando normalmente.

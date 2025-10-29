@@ -41,3 +41,15 @@ O usuário realiza a remoção de uma pessoa ([RF008 - Remover usuário](https:/
 ### 9. Alterar situação do medicamento
 
 O usuário realiza a alteração de situação do medicamento: realizada ou esquecida ([RF009 - Alterar situação do medicamento](https://github.com/daniellucas04/healtime/wiki/RF010-%E2%80%90-Alterar-situa%C3%A7%C3%A3o-do-medicamento))
+
+### 10. Realizar Configuração Inicial
+Na primeira vez que abre o aplicativo, o usuário é guiado para criar seu perfil principal.
+([RF010 - Primeira Utilização](https://github.com/daniellucas04/healtime/wiki/RF010-‐-Primeira-Utilização))
+
+### 11. Personalizar o Tema do Aplicativo
+O usuário acessa as configurações e escolhe um tema visual para a interface (ex: claro ou escuro).
+([RF011 - Tema do Aplicativo](https://github.com/daniellucas04/healtime/wiki/RF011-‐-Tema-do-Aplicativo))
+
+### 12. Compartilhar Relatório de Medicamentos
+O usuário gera um resumo em texto dos medicamentos de um perfil e o envia para outros aplicativos.
+([RF012 - Compartilhamento de Texto](https://github.com/daniellucas04/healtime/wiki/RF012-‐-Compartilhamento-de-Texto))

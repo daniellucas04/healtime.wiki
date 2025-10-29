@@ -10,43 +10,43 @@ A página inicial deve listar os medicamentos cadastrados pelo usuário. [Mais d
 
 ### RF003 - Editar Medicamento 
 
-O usuário tem opção de editar o medicamento selecionado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Permitir a edição das informações de um medicamento existente. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF004 - Remover medicamento
 
-O usuário vai ter opção de excluir o medicamento selecionado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Permitir a exclusão de um medicamento da lista de um usuário. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF005 - Cadastrar usuário
 
-O sistema vai permitir criação mais de um usuário. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Permitir que crie e gerencie múltiplos perfis de usuário. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF006 - Listar usuários
 
-O sistema vai permitir listar todos os usuários. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Exibir a lista de todos os perfis de usuários cadastrados no aplicativo. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF007 - Editar usuários 
 
-O sistema vai permitir editar o usuário selecionado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Permitir a edição das informações de um perfil de usuário existente [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF008 - Remover usuários 
 
-O sistema vai permitir excluir usuários. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Permitir a exclusão de um perfil de usuário e todos os seus dados associados. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF009 - Alterar situação do medicamento 
 
-O usuário consegue atualizar a situação do medicamento. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+ Permitir que o usuário marque um estado do medicamento como "tomado" ou "esquecido". [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF010 - Primeira utilização
 
-O aplicativo deve verificar se é a primeira inicialização no dispositivo em que está instalado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Verificar se é o primeiro uso do aplicativo e guiar na criação do perfil do usuário. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF011 - Tema do aplicativo 
 
-O usuário tem a opção de escolher o tema do aplicativo. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Oferecer ao usuário a opção de escolher entre temas visuais. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF012 - Compartilhamento de texto 
 
-Para cada perfil, o aplicativo deve permitir que o usuário envie um texto com os dados dos medicamentos e agendamento. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Gerar e permitir o compartilhamento de um relatório textual dos medicamentos. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ## Requisitos Não-Funcionais
 

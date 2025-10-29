@@ -50,6 +50,6 @@ Na primeira vez que abre o aplicativo, o usuário é guiado para criar seu perfi
 O usuário acessa as configurações e escolhe um tema visual para a interface (ex: claro ou escuro).
 ([RF011 - Tema do Aplicativo](https://github.com/daniellucas04/healtime/wiki/RF011-‐-Tema-do-Aplicativo))
 
-### 12. Compartilhar Relatório de Medicamentos
-O usuário gera um resumo em texto dos medicamentos de um perfil e o envia para outros aplicativos.
+### 12. Compartilhar Medicamentos
+O usuário gera um resumo em texto do medicamento e o envia para outros aplicativos.
 ([RF012 - Compartilhamento de Texto](https://github.com/daniellucas04/healtime/wiki/RF012-‐-Compartilhamento-de-Texto))

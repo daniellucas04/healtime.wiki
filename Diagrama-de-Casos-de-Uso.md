@@ -53,3 +53,7 @@ O usuário acessa as configurações e escolhe um tema visual para a interface (
 ### 12. Compartilhar Medicamentos
 O usuário gera um resumo em texto do medicamento e o envia para outros aplicativos.
 ([RF012 - Compartilhamento de Texto](https://github.com/daniellucas04/healtime/wiki/RF012-‐-Compartilhamento-de-Texto))
+
+### 13. Notificar usuário
+O aplicativo notifica o usuário no momento de administração, antes da administração ou após administração do medicamento.
+([RF013 - Notificação do medicamento](https://github.com/daniellucas04/healtime/wiki/RF013-‐-Notificação-do-medicamento))

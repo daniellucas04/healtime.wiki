@@ -12,17 +12,10 @@
 
 ## Diagrama de sequência
 
-<img width="927" height="697" alt="diagrama-sequencia-medicamento-cadastro" src="https://github.com/user-attachments/assets/9ceed099-020e-4209-bb9e-f86ee97b45d2" />
+<img alt="diagrama-sequencia-tema" src="https://github.com/user-attachments/assets/eb7c0377-cb83-4edb-86d5-2de26ed8dc24" />
 
 <br>
 
-Ao entrar na tela de cadastro o `primeiro passo` deve ser exibido:
-- Após inserção da entrada e tocar no botão próximo, o `segundo passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `terceiro passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `quarto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `quinto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `sexto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `sétimo passo` deve ser exibido.
-
-Após todas os passos serem preechidos e o tocar no botão finalizar. O controller deverá receber os dados e instânciar um objeto da classe `Medication` para popular os dados e logo após instânciar um objeto do tipo `MedicationDao`. Ao instânciar os objetos deverá utilizar o método `insert`, passando como entrada o objeto da classe `Medication`. No fim da operação, o usuário será redirecionado para a página inicial
-
+O usuário abre o menu na tela inicial e o Drawer é exibido, mostrando a opção de alternar o tema.
+O usuário aciona o switch para ativar o tema escuro ou voltar para o tema claro.
+O Drawer envia a solicitação ao ThemeProvider e aplica imediatamente o novo tema em toda a interface e salva o tema atual (tema escuro/tema claro)

@@ -36,11 +36,11 @@ O usuário realiza a alteração de informações de uma pessoa ([RF007 - Editar
 
 ### 8. Remover usuário
 
-O usuário realiza a remoção de uma pessoa ([RF008 - Remover usuário](https://github.com/daniellucas04/healtime/wiki/RF009-%E2%80%90-Remover-Usu%C3%A1rio))
+O usuário realiza a remoção de uma pessoa ([RF008 - Remover usuário](https://github.com/daniellucas04/healtime/wiki/RF008-%E2%80%90-Remover-Usu%C3%A1rio))
 
 ### 9. Alterar situação do medicamento
 
-O usuário realiza a alteração de situação do medicamento: realizada ou esquecida ([RF009 - Alterar situação do medicamento](https://github.com/daniellucas04/healtime/wiki/RF010-%E2%80%90-Alterar-situa%C3%A7%C3%A3o-do-medicamento))
+O usuário realiza a alteração de situação do medicamento: realizada ou esquecida ([RF009 - Alterar situação do medicamento](https://github.com/daniellucas04/healtime/wiki/RF009-%E2%80%90-Alterar-situa%C3%A7%C3%A3o-do-medicamento))
 
 ### 10. Realizar Configuração Inicial
 Na primeira vez que abre o aplicativo, o usuário é guiado para criar seu perfil principal.

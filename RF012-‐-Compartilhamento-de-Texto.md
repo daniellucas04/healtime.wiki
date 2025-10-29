@@ -39,7 +39,7 @@ Olá Usuário! Você possui um medicamento agendado.
 - PARACETAMOL (28/10/2025) às 14:00
 ```
 
-A mensagem é enviada ao serviço SharePlus através do método SharePlus.instance.share(ShareParams), que encapsula o texto e o título “Compartilhar medicamento agendado”.
+A mensagem é enviada ao serviço SharePlus através do método `SharePlus.instance.share(ShareParams)`, que encapsula o texto e o título “Compartilhar medicamento agendado”.
 
 O SharePlus chama a interface nativa do sistema operacional (Android/iOS), solicitando ao sistema que exiba o menu padrão de compartilhamento.
 

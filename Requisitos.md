@@ -34,7 +34,7 @@ Permitir a exclusão de um perfil de usuário e todos os seus dados associados. 
 
 ### RF009 - Alterar situação do medicamento 
 
- Permitir que o usuário marque um estado do medicamento como "tomado" ou "esquecido". [Mais detalhes](Diagrama-de-Casos-de-Uso)
+Permitir que o usuário marque um estado do medicamento como "tomado" ou "esquecido". [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ### RF010 - Primeira utilização
 
@@ -47,6 +47,10 @@ Oferecer ao usuário a opção de escolher entre temas visuais. [Mais detalhes](
 ### RF012 - Compartilhamento de texto 
 
 Gerar e permitir o compartilhamento de um relatório textual dos medicamentos. [Mais detalhes](Diagrama-de-Casos-de-Uso)
+
+### RF013 - Notificações de medicamentos
+
+Permitir que o usuário selecione se deseja receber notificações sobre o medicamento cadastrado. [Mais detalhes](Diagrama-de-Casos-de-Uso)
 
 ## Requisitos Não-Funcionais
 

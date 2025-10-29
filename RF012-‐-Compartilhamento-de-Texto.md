@@ -5,7 +5,7 @@
 | **Origem**             | Este requisito é executado sempre que o usuário toca no botão de compartilhamento dentro do card do medicamento escolhido na tela inicial. |
 | **Saída**              | Um texto formatado com os dados do medicamento é gerado e enviado para o mecanismo de compartilhamento do sistema operacional. |
 | **Destino**            | O aplicativo externo selecionado (ex: WhatsApp, e-mail, Telegram, etc.) recebe o texto para envio. |
-| **Ação**               | Na tela inicial do aplicativo, onde os medicamentos são listado: <br> **O usuário toca no ícone de compartilhamento (_send_rounded_) a função de formatação do texto recebe o medicamento escolhido para criar o texto de compartilhamento. O aplicativo chama o serviço `Share.share(text)` da biblioteca **Share Plus** que permite o compartilhamento do texto para aplicativos externos. |
+| **Ação**               | Na tela inicial do aplicativo, onde os medicamentos são listado: <br> **O usuário toca no ícone de compartilhamento** (_send_rounded_) a função de formatação do texto recebe o medicamento escolhido para criar o texto de compartilhamento. O aplicativo chama o serviço `Share.share(text)` da biblioteca **Share Plus** que permite o compartilhamento do texto para aplicativos externos. |
 | **Pré-condição**       | O medicamento deve estar cadastrado e listado na tela de detalhes.        |
 | **Pós-condição**       | O texto com os dados do medicamento é disponibilizado para envio via aplicativo externo. |
 | **Efeitos colaterais** | Nenhum.                                                                   |

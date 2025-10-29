@@ -27,7 +27,7 @@ Este componente recebe os dados de medicamentos (lista de items) e constrói din
 
 - O usuário pressiona o botão de compartilhamento em um dos cards. Essa ação dispara o método interno `_shareMedication(medication)`.
 
-O método _shareMedication() é executado:
+O método `_shareMedication()` é executado:
 
 - Obtém as informações do medicamento (nome, data e hora).
 

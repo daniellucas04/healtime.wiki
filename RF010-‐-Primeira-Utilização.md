@@ -12,17 +12,10 @@
 
 ## Diagrama de sequência
 
-<img width="927" height="697" alt="diagrama-sequencia-medicamento-cadastro" src="https://github.com/user-attachments/assets/9ceed099-020e-4209-bb9e-f86ee97b45d2" />
+<img alt="diagrama-sequencia-medicamento-cadastro" src="https://github.com/user-attachments/assets/bbf68110-4a17-4305-95b6-9401d18b80a5" />
 
 <br>
 
-Ao entrar na tela de cadastro o `primeiro passo` deve ser exibido:
-- Após inserção da entrada e tocar no botão próximo, o `segundo passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `terceiro passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `quarto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `quinto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `sexto passo` deve ser exibido. 
-- Após inserção da entrada e tocar no botão próximo, o `sétimo passo` deve ser exibido.
+Quando o usuário acessar o aplicativo o sistema irá verificar se o esse é o primeiro acesso.
 
-Após todas os passos serem preechidos e o tocar no botão finalizar. O controller deverá receber os dados e instânciar um objeto da classe `Medication` para popular os dados e logo após instânciar um objeto do tipo `MedicationDao`. Ao instânciar os objetos deverá utilizar o método `insert`, passando como entrada o objeto da classe `Medication`. No fim da operação, o usuário será redirecionado para a página inicial
-
+Caso seja o primeiro acesso, o app exibe o tutorial de 5 telas com botão "Pular" e após o tutorial (ou pulo), o usuário informa nome e data de nascimento cadastrando um novo usuário. E caso não seja o primeiro acesso o sistema irá te redirecionar a HomePage sem que seja necessário ver o tutorial e criar um novo usuário.

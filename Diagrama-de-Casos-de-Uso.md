@@ -1,6 +1,6 @@
 ## Diagrama
 
-<img width="700" height="800" alt="diagrama_caso_de_uso" src="https://github.com/user-attachments/assets/70340ff3-4d9d-4284-a904-dacb55c24445" />
+<img width="800" height="800" alt="diagrama_caso_de_uso" src="https://github.com/user-attachments/assets/04d0d198-f317-410a-b6d2-687a0846f806" />
 
 O sistema possui apenas um ator, o próprio usuário.
 
@@ -43,17 +43,36 @@ O usuário realiza a remoção de uma pessoa ([RF008 - Remover usuário](https:/
 O usuário realiza a alteração de situação do medicamento: realizada ou esquecida ([RF009 - Alterar situação do medicamento](https://github.com/daniellucas04/healtime/wiki/RF009-%E2%80%90-Alterar-situa%C3%A7%C3%A3o-do-medicamento))
 
 ### 10. Realizar Configuração Inicial
+
 Na primeira vez que abre o aplicativo, o usuário é guiado para criar seu perfil principal.
 ([RF010 - Primeira Utilização](https://github.com/daniellucas04/healtime/wiki/RF010-‐-Primeira-Utilização))
 
 ### 11. Personalizar o Tema do Aplicativo
+
 O usuário acessa as configurações e escolhe um tema visual para a interface (ex: claro ou escuro).
 ([RF011 - Tema do Aplicativo](https://github.com/daniellucas04/healtime/wiki/RF011-‐-Tema-do-Aplicativo))
 
 ### 12. Compartilhar Medicamentos
+
 O usuário gera um resumo em texto do medicamento e o envia para outros aplicativos.
 ([RF012 - Compartilhamento de Texto](https://github.com/daniellucas04/healtime/wiki/RF012-‐-Compartilhamento-de-Texto))
 
 ### 13. Notificar usuário
+
 O aplicativo notifica o usuário no momento de administração, antes da administração ou após administração do medicamento.
 ([RF013 - Notificação do medicamento](https://github.com/daniellucas04/healtime/wiki/RF013-‐-Notificação-do-medicamento))
+
+### 14. Acessar relatório de medicamentos
+
+O aplicativo deve possuir uma tela onde o usuário pode consultar informações gerais sobre os seus medicamentos cadastrados.
+([RF014 - Acessar relatório de medicamentos](https://github.com/daniellucas04/healtime/wiki/RF014-‐-Relatório-de-medicamentos))
+
+### 15. Realizar backup
+
+O aplicativo deve permitir o usuário realizar um backup dos dados e poder utilizá-lo para restaurar os dados
+([RF015 - Realizar backup](https://github.com/daniellucas04/healtime/wiki/RF015-‐-Realizar-backup))
+
+### 16. Restaurar aplicativo
+
+O aplicativo deve permitir o usuário restaurar para as configurações iniciais
+([RF016 - Restaurar aplicativo](https://github.com/daniellucas04/healtime/wiki/RF016-‐-Restaurar-aplicativo))

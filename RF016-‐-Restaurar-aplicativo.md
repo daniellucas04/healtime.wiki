@@ -12,7 +12,7 @@
 
 ## Diagrama de sequência
 
-<img width="1001" height="526" alt="diagrama-sequencia-restauracao-app" src="https://github.com/user-attachments/assets/586d1611-6305-48df-b691-422fb12dc079" />
+<img width="1001" height="526" alt="diagrama-sequencia-restauracao-app" src="https://github.com/user-attachments/assets/ab11a352-cdc4-4c52-8aa3-fb863c74b2b3" />
 
 <br>
 

@@ -12,49 +12,37 @@
 
 ## Diagrama de sequência
 
-<img width="1342" height="468" alt="diagrama-sequencia-medicamento-notificacao" src="https://github.com/user-attachments/assets/c9185ecf-e676-4507-928c-5ebf031df4e0" />
+<img width="1001" height="526" alt="diagrama-sequencia-restauracao-app" src="https://github.com/user-attachments/assets/586d1611-6305-48df-b691-422fb12dc079" />
 
 <br>
 
-Ao entrar na tela de notificações de medicamento, o usuário visualizará as opções disponíveis para configurar o tipo de notificação desejada.
+Ao entrar na tela menu, o usuário visualizará o botão para restauração do sistema.
 
 O processo segue conforme os passos abaixo:
 
-Ao abrir a tela CreateMedicationStep9Notifications():
-O sistema inicializa o componente de configuração de notificações e carrega os medicamentos recentemente cadastrados.
+Ao abrir a tela MenuView():
+O sistema inicializa o botão de restauração do sistema.
 
-O usuário seleciona o tipo de notificação desejado:
-As opções disponíveis são:
-- Não notificar
-- Notificar no horário
-- Notificar com adiantamento (5 minutos antes)
-- Notificar com atraso (5 minutos depois)
+O usuário pressiona o botão de restauração e então:
 
-A tela chama o método hasPermission() do NotificationService:
-O sistema verifica se o aplicativo possui permissão do sistema operacional para exibir notificações.
+A tela chama o método Authenticate.requestAuth() do Authenticate helper:
+O sistema solicita autenticação do usuário.
 
-Caso não possua permissão, o aplicativo exibe um diálogo solicitando autorização ao usuário (via showDialog()), oferecendo a opção de conceder ou negar a permissão.
+Caso não possua permissão, o aplicativo volta para o menu sem nenhuma ação tomada.
 
 Caso o usuário conceda a permissão, o processo continua normalmente.
 
-A tela solicita o acesso ao banco de dados local:
-Através da chamada DatabaseHelper.instance, o aplicativo obtém a instância atual do banco de dados SQLite, utilizada para acessar os agendamentos dos medicamentos.
+A tela exibe um alerta e solicita uma confirmação para prosseguir com a restauração do sistema através do showDialog().
 
-A tela acessa o DAO para buscar os agendamentos:
-É instanciado o MedicationScheduleDao, e o método getByIdForScheduling(id) é chamado para recuperar os registros de horários associados ao(s) medicamento(s) recém-cadastrado(s).
-O DAO consulta o banco de dados e retorna uma lista de objetos MedicationSchedule com as informações necessárias para o agendamento.
+Caso não possua confirmação o aplicativo volta para o menu sem nenhuma ação tomada.
 
-Agendamento das notificações:
-A tela chama o método scheduleMedicationNotifications(medicationSchedule, type) do NotificationService, passando como parâmetros os dados de cada medicamento e o tipo de notificação selecionado.
-O serviço então cria as notificações locais no sistema operacional conforme a configuração escolhida:
+Caso o usuário confirme a restaução, o processo continua normalmente.
 
-- inHour: notificação no horário exato.
-- advance: notificação 5 minutos antes.
-- delayed: notificação 5 minutos após o horário programado.
-- off: nenhuma notificação é agendada.
+Através da chamada DatabaseHelper.instance.resetDatabase(), o aplicativo obtém a instância atual do banco de dados SQLite, e realiza o reset do banco de dados, excluindo os dados cadastrados nas tabelas.
 
-Exibição do carregamento:
-Enquanto o processo de agendamento é executado, o aplicativo exibe um indicador de carregamento (loading) para o usuário, informando que as notificações estão sendo configuradas.
+Através da chamada notification.cancelAllNotifications(), o aplicativo irá remover todas as notificações que estão agendadas.
+
+Por fim, o sistema irá redirecionar o usuário com a chamada Navigator.pushNamedAndRemoveUntil(), enviando o usuário para a tela de introdução do aplicativo.
 
 Conclusão do processo:
-Após o agendamento de todas as notificações, o sistema remove o indicador de carregamento e redireciona o usuário para a tela inicial do aplicativo, concluindo a configuração de notificações.
+Após restauração do aplicativo, o usuário é redirecionado a tela de introdução do aplicativo, finalizando a restauração.

@@ -1,9 +1,37 @@
 O aplicativo desenvolvido neste projeto utiliza as seguintes linguagens para sua construção:
 
-- Dart v3.9.0 
-- Flutter v3.35.2
-- SQLite (Versão do S.O)
+# Dependências do projeto e suas licenças
 
-### Referências
+Flutter - **BSD 3-Clause** - https://github.com/flutter/flutter/blob/master/LICENSE
 
-Documentação do Flutter: https://docs.flutter.dev/get-started/install?_gl=1*w0jc72*_ga*MTUwNzI0NTM5LjE3NTQ0NDUzNzQ.*_ga_04YGWK0175*czE3NTY3ODQ4MjAkbzYkZzAkdDE3NTY3ODQ4MjAkajYwJGwwJGgw
+Flutter Localizations - **BSD 3-Clause** - https://pub.dev/packages/flutter_localization/license
+
+Intl - **BSD 3-Clause** - https://pub.dev/packages/intl/license
+
+Local Auth - **BSD 3-Clause** - https://pub.dev/packages/local_auth/license
+
+Path - **BSD 3-Clause** - https://pub.dev/packages/path/license
+
+Provider - **MIT License** - https://pub.dev/packages/provider/license
+
+SqfLite - **BSD 2-Clause** - https://pub.dev/packages/sqflite/license
+
+Wheel Slider - **MIT License** - https://pub.dev/packages/wheel_slider/license
+
+Share Plus - **BSD 3-Clause** - https://pub.dev/packages/share_plus/license
+
+Flutter Local Notifications - **BSD 3-Clause** - https://pub.dev/packages/flutter_local_notifications/license
+
+Permission Handler - **MIT License** - https://pub.dev/packages/permission_handler/license
+
+Shared Preferences - **BSD 3-Clause** - https://pub.dev/packages/shared_preferences/license
+
+Carousel Slider - **MIT License** - https://pub.dev/packages/carousel_slider/license
+
+Path Provider - **MIT License** - https://pub.dev/packages/path_provider/license
+
+Quiver - **Apache 2.0** - [Página de licença](https://pub.dev/packages/quiver/license)
+
+# Ferramenta utilizada para desenvolvimento
+
+VSCode - **MIT License** - https://github.com/microsoft/vscode/blob/main/LICENSE.txt

@@ -1,6 +1,4 @@
-O aplicativo desenvolvido neste projeto utiliza as seguintes linguagens para sua construção:
-
-# Dependências do projeto e suas licenças
+### Dependências do projeto e suas licenças
 
 Flutter - **BSD 3-Clause** - https://github.com/flutter/flutter/blob/master/LICENSE
 
@@ -32,6 +30,6 @@ Path Provider - **MIT License** - https://pub.dev/packages/path_provider/license
 
 Quiver - **Apache 2.0** - [Página de licença](https://pub.dev/packages/quiver/license)
 
-# Ferramenta utilizada para desenvolvimento
+### Ferramenta utilizada para desenvolvimento
 
 VSCode - **MIT License** - https://github.com/microsoft/vscode/blob/main/LICENSE.txt
